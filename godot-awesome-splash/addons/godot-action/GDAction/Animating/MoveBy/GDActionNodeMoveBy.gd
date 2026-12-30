@@ -26,4 +26,3 @@ func move_by(vector, duration: float, delay = 0.0, speed = 1.0):
 	self.speed = speed
 	_reset_value()
 	_run()
-

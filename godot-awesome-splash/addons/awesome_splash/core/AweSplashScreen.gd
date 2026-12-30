@@ -22,13 +22,13 @@ func _ready():
 		self.outline_frame.visible = false
 
 
-func _get_configuration_warning():
-	var warnings = PackedStringArray()
+func _get_configuration_warnings() -> PackedStringArray:
+	var warnings := PackedStringArray()
 	if not self.outline_frame:
 		warnings.append("%s is missing a AspectNode" % name)
 		warnings.append("You can add AspectNode from \"Instance child scene\" button ")
 		warnings.append("or you can drag and drop AspectNode.tscn from addons/awesome_splash/")
-	return warnings.join("\n")
+	return warnings
 
 ### PUBLIC METHODS =============================================================
 

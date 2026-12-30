@@ -35,4 +35,3 @@ func ball_to_logo(duration):
 		]),
 		gd.hide()
 	]).start(circle)
-

@@ -93,4 +93,3 @@ func make_action_characters_run(delay: float) -> GDAction:
 		gd.wait(delay),
 		gd.move_by_x(2 * DISTANCE_MOVE, CHARACTERS_RUN_TIME).with_easing(-0.15)
 	])
-

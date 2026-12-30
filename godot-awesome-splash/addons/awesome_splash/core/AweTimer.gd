@@ -26,4 +26,3 @@ func wait(time: float):
 
 func cancel():
 	set_process(false)
-

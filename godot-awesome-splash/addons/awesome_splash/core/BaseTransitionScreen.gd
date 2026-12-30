@@ -56,11 +56,10 @@ func _process(delta):
 
 # overridden function
 # call once when node selected. Added to ordinary export
-func _get_property_list():
+func _get_property_list() -> Array[Dictionary]:
+	var property_list: Array[Dictionary] = []
 	if not Engine.is_editor_hint() or not is_inside_tree():
-		return []
-	
-	var property_list = []
+		return property_list
 	
 	if trainsition_type == TrainsitionType.FADE:
 		property_list.append({

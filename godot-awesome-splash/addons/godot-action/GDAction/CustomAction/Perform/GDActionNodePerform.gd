@@ -35,4 +35,3 @@ func _perform(selector, on_target, args):
 #	on_target.call(selector)
 	on_target.callv(selector, args)
 	finished()
-

@@ -44,4 +44,3 @@ func _start_run_action(run_action, on_target, is_waiting_finished) -> void:
 	if not action_node.finished_action_signal.is_connected(self._on_action_object_completed):
 		action_node.finished_action_signal.connect(self._on_action_object_completed)
 		
-

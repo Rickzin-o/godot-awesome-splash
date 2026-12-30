@@ -28,4 +28,3 @@ func scale_to(vector_scale: Vector2, duration: float, delay: float, speed: float
 	
 	_reset_value()
 	_run()
-

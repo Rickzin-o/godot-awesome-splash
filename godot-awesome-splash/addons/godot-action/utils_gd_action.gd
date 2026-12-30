@@ -174,4 +174,3 @@ func finish_all_action_on_node(node: Node):
 
 func finish_action_on_node(node: Node, action: GDAction):
 	_cache.finish_action_on_node(node, action)
-

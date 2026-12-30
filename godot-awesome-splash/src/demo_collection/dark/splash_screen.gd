@@ -87,4 +87,3 @@ func main_animation():
 		gd.perform("finished_animation", self) # finished and move other screen
 	])\
 	.start(self.aspect_node)
-

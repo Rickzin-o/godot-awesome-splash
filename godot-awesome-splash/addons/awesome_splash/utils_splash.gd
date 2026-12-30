@@ -14,4 +14,7 @@ func _find_splash_container_in_node(node):
 		return node
 	
 	for child in node.get_children():
-		return _find_splash_container_in_node(child)
+		var container = _find_splash_container_in_node(child)
+		if container != null:
+			return container
+	return null

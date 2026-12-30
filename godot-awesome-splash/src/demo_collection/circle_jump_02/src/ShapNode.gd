@@ -57,4 +57,3 @@ func _update_grow_width(_value: float, eased_value: float, _delta: float):
 	
 	line2d.set_point_position(0, point1)
 	line2d.set_point_position(1, point2)
-
