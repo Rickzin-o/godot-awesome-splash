@@ -27,13 +27,13 @@ var default_custom_node_time: float = 1.0
 
 ### BUILD IN ENGINE METHODS ====================================================
 
-func _get_configuration_warning():
-	var warnings = PackedStringArray()
+func _get_configuration_warnings() -> PackedStringArray:
+	var warnings := PackedStringArray()
 	if get_children().size() == 0:
 		warnings.append("%s is missing a AweSplashScreen or Custom Node" % name)
 	if move_to_scene == null:
 		warnings.append("%s still hasn't set move_to_scene" % name)
-	return warnings.join("\n")
+	return warnings
 
 
 func _ready():
@@ -76,24 +76,27 @@ func _get(property): # overridden
 		return default_custom_node_time
 	if property == "skip/type":
 		return skip_screen_type
+	return null
 
 
 func _set(property, value): # overridden
 	if property == "custom_node/type":
 		skip_custom_screen_type = value
-	if property == "custom_node/default_time":
+	elif property == "custom_node/default_time":
 		default_custom_node_time = value
-	if property == "skip/type":
+	elif property == "skip/type":
 		skip_screen_type = value
-	
+	else:
+		return false
+
 	notify_property_list_changed() # update inspect
 	return true
 
 
-func _get_property_list():
+func _get_property_list() -> Array[Dictionary]:
+	var property_list: Array[Dictionary] = []
 	if not Engine.is_editor_hint() or not is_inside_tree():
-		return []
-	var property_list = []
+		return property_list
 
 	property_list.append(
 		{
